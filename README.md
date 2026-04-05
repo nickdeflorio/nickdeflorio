@@ -1,16 +1,19 @@
-## Hi there 👋
+# Nick Deflorio
 
-<!--
-**nickdeflorio/nickdeflorio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm the founder of **[Onyx Trading Education](https://onyxtradingeducation.com)** — a Sydney-based trading education company helping everyday people learn how to trade the financial markets and build a genuine skill set that generates income.
 
-Here are some ideas to get you started:
+Since 2020, Onyx Trading Education has helped hundreds of students across Australia, the UK, and beyond develop as traders — no finance background required.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- 📍 Based in Sydney, Australia
+- 📈 Active trader who trades using prop firm capital
+- 🏢 Founder of [Onyx Trading Education](https://onyxtradingeducation.com)
+- 🌐 Personal site: [nickdeflorio.com](https://nickdeflorio.com)
+- 🐦 X: [@nick_deflorio](https://x.com/nick_deflorio)
+- 📸 Instagram: [@nickde___](https://instagram.com/nickde___)
+- 🎥 YouTube: [@nickdeflorio](https://youtube.com/@nickdeflorio)
+
+## Get Started
+
+If you want to learn trading, visit **[onyxtradingeducation.com](https://onyxtradingeducation.com)** or connect with me at **[nickdeflorio.com](https://nickdeflorio.com)**.
